@@ -1,0 +1,16 @@
+root: ./
+structure:
+  readme: README.md
+  summary: SUMMARY.md
+theme:
+  colors:
+    primary: "#00FF7F"
+    background: "#0A0A0A"
+    surface: "#111111"
+    text: "#E8FFE8"
+    border: "#1A3A1A"
+    code-background: "#0D1A0D"
+    code-text: "#39FF14"
+  fonts:
+    body: "Inter"
+    code: "JetBrains Mono"
